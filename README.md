@@ -25,9 +25,13 @@ A responsive multi-page security company website built with React + Vite.
 ## Check the quote flow on a phone
 
 Use the [Secure Guard project walkthrough](https://aneeqorax.site/work/secure-guard/)
-as a reference. Select a package, enter fictional enquiry details and open the
-WhatsApp draft. Check that the package and location match the form, then go back
-and change the package. The second draft should contain the new selection.
+as a reference for the intended flow. To run the app locally, first confirm that
+`src/main.jsx` and its imports are present. The current public snapshot is missing
+that entry file, so use a complete checkout or a working preview for this test.
+
+Enter fictional enquiry details and open the WhatsApp draft. Compare the draft
+with the form, then go back and change one field. The second draft should reflect
+the change.
 Close both drafts without sending. Keep access codes and site security details
 out of the enquiry.
 
