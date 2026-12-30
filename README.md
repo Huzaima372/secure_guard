@@ -22,6 +22,15 @@ A responsive multi-page security company website built with React + Vite.
 - No backend required
 - External image URLs from Unsplash for the visual content
 
+## Check the quote flow on a phone
+
+Use the [Secure Guard project walkthrough](https://aneeqorax.site/work/secure-guard/)
+as a reference. Select a package, enter fictional enquiry details and open the
+WhatsApp draft. Check that the package and location match the form, then go back
+and change the package. The second draft should contain the new selection.
+Close both drafts without sending. Keep access codes and site security details
+out of the enquiry.
+
 ## Run
 
 ```bash
